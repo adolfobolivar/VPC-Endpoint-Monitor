@@ -1,0 +1,22 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# NEVER commit terraform.tfvars to version control — it is excluded by .gitignore.
+#
+# Supply AWS credentials via environment variables instead of this file:
+#   export AWS_ACCESS_KEY_ID="..."
+#   export AWS_SECRET_ACCESS_KEY="..."
+#   export AWS_DEFAULT_REGION="us-east-1"
+
+aws_region = "us-east-1"
+
+# Optional: receive SNS email alerts when remediation fails.
+# Leave as "" to skip the email subscription.
+alert_email = ""
+
+# Optional overrides — defaults are shown below.
+# vpc_cidr = "10.0.0.0/16"
+
+# team_subnets = {
+#   team_a = { cidr = "10.0.1.0/24", az = "us-east-1a" }
+#   team_b = { cidr = "10.0.2.0/24", az = "us-east-1b" }
+#   team_c = { cidr = "10.0.3.0/24", az = "us-east-1c" }
+# }
